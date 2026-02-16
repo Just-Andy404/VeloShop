@@ -1,0 +1,186 @@
+#container {
+  width: auto;
+  background: #ffffff;
+  
+  border: 1px solid rgb(255, 255, 255);
+ display: flex;
+ flex-direction: column;
+ align-items: stretch;
+}
+
+
+/* Баннер */
+.banner img {
+  width: 100%;
+  display: block;
+}
+
+/* Контент */
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+  
+  background: rgb(253, 253, 253);
+  border: 0px solid rgb(255, 255, 255);
+  margin: 3px;
+  padding: 5px;
+  flex:5;
+  display: flex;
+  flex-direction: row; 
+  justify-content: center;
+  margin: 40px auto;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+}
+
+/* FAQ */
+.faq {
+  background: #f0f0f0;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 15px 0;
+  text-align: left;
+}
+
+  #navigation {
+  margin: 3px;
+  padding: 5px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  }
+
+
+  #footer {
+  background: rgb(255, 255, 255);
+  border: 1px solid si rgb(255, 255, 255);
+  margin: 3px;
+  padding: 5px;
+  flex:2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  }
+
+
+  .leftpanel {
+  border: 5px solid rgb(63, 63, 61);
+  margin: 3px;
+  padding: 5px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  }
+  .rightpanel {
+  border: 5px solid  rgb(0, 0, 0);
+  margin: 3px;
+  padding: 5px;
+  flex: 1;
+  }
+   .comment {
+  background: rgb(240, 240, 240);
+  border: 1px solid  rgb(0, 0, 0);
+  margin: 3px;
+  padding: 5px;
+  flex: 2;
+  height: 50px;
+  }
+
+  /*   меню  ----------------*/
+#menu{
+  margin-left: 15%
+}
+#navigation ul {
+  display: flex;              
+  justify-content: center;    
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul, li {
+margin: 0;
+padding: 0;
+}
+ul {
+list-style: none;
+width: 100%;
+}
+li {
+width: auto;
+}
+a {
+background: rgb(0, 0, 0);
+color: rgb(255, 255, 255);
+/*display: block; */
+font: bold 13px sans-serif;
+padding: 10px 25px;
+text-align: center;
+text-decoration: none;
+}
+li:hover a {
+background:rgb(44, 44, 44);
+}
+
+
+/* Настройки для текста*/
+
+p {
+  text-align: justify;
+  margin-right: 30px;
+  margin-left: 20px;
+  font-family: sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  color : rgb(0, 0, 0);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+
+/* Шапка */
+#header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Баннер */
+.banner img {
+  width: 100%;
+  display: block;
+}
+
+/* Контент */
+.contentinfo {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.contentinfo p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* FAQ */
+.faq {
+  background: #f0f0f0;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 15px 0;
+  text-align: left;
+}
